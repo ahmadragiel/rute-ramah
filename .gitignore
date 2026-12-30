@@ -29,3 +29,89 @@ Homestead.json
 .env.production
 .phpactor.json
 auth.json
+
+# Environment files, keys, and credentials
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+credentials*.json
+secrets*.json
+*.secret
+.netrc
+
+# Local caches and temporary files
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# LOCAL AI CONFIGURATION
+# ==========================================
+
+# OpenCode and Antislop
+/.opencode/
+/opencode.json
+/opencode.jsonc
+
+# AI Agent Instructions
+/AGENTS.md
+/AGENTS.override.md
+/CLAUDE.md
+/GEMINI.md
+
+# AI Editor Configuration
+/.cursor/
+/.claude/
+/.gemini/
+*.cursorrules
+
+# Copilot and other local AI agent configuration
+/.github/copilot-instructions.md
+/.github/instructions/
+/.github/prompts/
+/.github/agents/
+/.github/chatmodes/
+/copilot-instructions.md
+/.copilot/
+/.codex/
+/.continue/
+/.clinerules
+/.windsurfrules
+/.roo/
+/.aider*
+/.ai/
+/.ai-prompts/
+/ai-notes/
+
+# Local AI prompts
+/.ai-local/
+
+# ==========================================
+# LOCAL DATA - DO NOT COMMIT
+# ==========================================
+
+# Private report attachments
+/storage/app/private/
+
+# Raw OpenStreetMap imports
+/storage/app/imports/
+
+# Local SQLite database and backups
+/database/*.sqlite
+/database/*.sqlite-*
+/database/*.db
+/database/*.sql
+/database/*.dump
+/database/*.bak
+/database/*.backup
+/database/backups/

@@ -1,0 +1,99 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API fixture for RuteRamah tests",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-30T00:00:00Z"
+  },
+  "elements": [
+    {
+      "type": "way",
+      "id": 900001,
+      "timestamp": "2026-12-01T08:00:00Z",
+      "tags": {
+        "highway": "footway",
+        "footway": "sidewalk",
+        "name": "Trotoar Uji A",
+        "surface": "paving_stones",
+        "width": "1.8"
+      },
+      "geometry": [
+        { "lat": -6.4050, "lon": 106.8170 },
+        { "lat": -6.4055, "lon": 106.8175 },
+        { "lat": -6.4060, "lon": 106.8180 }
+      ]
+    },
+    {
+      "type": "way",
+      "id": 900002,
+      "timestamp": "2026-12-01T08:05:00Z",
+      "tags": {
+        "highway": "footway",
+        "footway": "crossing",
+        "crossing": "zebra",
+        "name": "Penyeberangan Uji B"
+      },
+      "geometry": [
+        { "lat": -6.4062, "lon": 106.8182 },
+        { "lat": -6.4064, "lon": 106.8186 }
+      ]
+    },
+    {
+      "type": "way",
+      "id": 900003,
+      "timestamp": "2026-12-01T08:10:00Z",
+      "tags": {
+        "highway": "footway",
+        "name": "Jalur Uji C",
+        "surface": "concrete"
+      },
+      "geometry": [
+        { "lat": -6.4066, "lon": 106.8188 },
+        { "lat": -6.4069, "lon": 106.8192 }
+      ]
+    },
+    {
+      "type": "way",
+      "id": 900004,
+      "timestamp": "2026-12-01T08:15:00Z",
+      "tags": {
+        "highway": "pedestrian",
+        "name": "Area Uji D",
+        "lit": "yes"
+      },
+      "geometry": [
+        { "lat": -6.4070, "lon": 106.8194 },
+        { "lat": -6.4072, "lon": 106.8199 }
+      ]
+    },
+    {
+      "type": "way",
+      "id": 900005,
+      "timestamp": "2026-12-01T08:20:00Z",
+      "tags": {
+        "highway": "steps",
+        "name": "Tangga Uji E",
+        "step_count": "8",
+        "handrail": "yes"
+      },
+      "geometry": [
+        { "lat": -6.4074, "lon": 106.8201 },
+        { "lat": -6.4076, "lon": 106.8204 }
+      ]
+    },
+    {
+      "type": "way",
+      "id": 900006,
+      "timestamp": "2026-12-01T08:25:00Z",
+      "tags": {
+        "highway": "path",
+        "foot": "designated",
+        "name": "Path Uji F",
+        "surface": "gravel"
+      },
+      "geometry": [
+        { "lat": -6.4078, "lon": 106.8206 },
+        { "lat": -6.4080, "lon": 106.8209 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+@import '@fontsource/atkinson-hyperlegible/400.css';
+@import '@fontsource/atkinson-hyperlegible/700.css';
+@import '@fontsource-variable/bricolage-grotesque/index.css';
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Atkinson Hyperlegible', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Bricolage Grotesque', 'Atkinson Hyperlegible', ui-sans-serif, system-ui, sans-serif;
+
+    --color-paper: #f6f1e5;
+    --color-cream: #fffcf5;
+    --color-ink: #17231f;
+    --color-forest: #123c35;
+    --color-forest-deep: #0b2a25;
+    --color-clay: #a63a20;
+    --color-clay-light: #f3b99f;
+    --color-moss: #dde8de;
+    --color-muted: #4f625c;
+    --color-line: #d8d0bf;
+    --color-focus-light: #ffd8bf;
+}
+
+@layer base {
+    :root {
+        color-scheme: light;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        @apply bg-paper font-sans text-ink antialiased;
+    }
+
+    ::selection {
+        @apply bg-clay text-cream;
+    }
+
+    a[href],
+    button:not(:disabled),
+    summary,
+    select,
+    label[for],
+    input[type='checkbox'],
+    input[type='radio'] {
+        cursor: pointer;
+    }
+
+    button:disabled,
+    [aria-disabled='true'] {
+        cursor: not-allowed;
+    }
+
+    :focus-visible {
+        outline: 3px solid var(--color-clay);
+        outline-offset: 3px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        html {
+            scroll-behavior: auto;
+        }
+
+        *,
+        *::before,
+        *::after {
+            animation-duration: 0.01ms !important;
+            animation-iteration-count: 1 !important;
+            transition-duration: 0.01ms !important;
+        }
+    }
+}
+
+/* Tailwind's transition-colors includes outline-color; show focus rings immediately. */
+:focus-visible {
+    transition-duration: 0s;
+}
+
+.rr-map.leaflet-container {
+    background: var(--color-moss);
+    font-family: var(--font-sans);
+    font-size: 16px;
+}
+
+.rr-map.leaflet-container:focus-visible {
+    outline: 3px solid var(--color-clay);
+    outline-offset: 3px;
+}
+
+.rr-map .rr-map-label {
+    border: 1px solid var(--color-forest);
+    border-radius: 6px;
+    background: var(--color-forest);
+    color: var(--color-cream);
+    font-family: var(--font-sans);
+    font-size: 0.8125rem;
+    font-weight: 700;
+    line-height: 1.2;
+    padding: 5px 8px;
+    opacity: 1;
+    box-shadow: none;
+}
+
+.rr-map .rr-map-label.leaflet-tooltip-top::before {
+    border-top-color: var(--color-forest);
+}
+
+.rr-map .rr-map-tooltip {
+    border: 1px solid var(--color-forest);
+    border-radius: 6px;
+    background: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 0.8125rem;
+    font-weight: 700;
+    line-height: 1.2;
+    padding: 5px 8px;
+    opacity: 1;
+    box-shadow: none;
+}
+
+.rr-map .rr-map-tooltip.leaflet-tooltip-top::before {
+    border-top-color: var(--color-forest);
+}
+
+.rr-map .rr-map-tooltip.leaflet-tooltip-bottom::before {
+    border-bottom-color: var(--color-forest);
+}
+
+.rr-map .rr-map-tooltip.leaflet-tooltip-left::before {
+    border-left-color: var(--color-forest);
+}
+
+.rr-map .rr-map-tooltip.leaflet-tooltip-right::before {
+    border-right-color: var(--color-forest);
+}
+
+.rr-map .rr-map-segment {
+    cursor: pointer;
+}
+
+.rr-map .rr-map-segment:focus-visible {
+    outline: 3px solid var(--color-clay);
+    outline-offset: 3px;
+}
+
+.rr-map .rr-map-segment--selected {
+    filter: drop-shadow(0 0 2px rgb(23 35 31 / 0.6));
+}
+
+.rr-map-attribution a {
+    display: inline-block;
+    margin-block: -4px;
+    padding-block: 4px;
+    color: var(--color-forest);
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: var(--color-clay);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+}
+
+.rr-map-attribution a:hover {
+    color: var(--color-clay);
+}
+
+.rr-map .rr-map-segment--report-selected {
+    filter: drop-shadow(0 0 3px rgb(166 58 32 / 0.7));
+}
+
+.rr-map.rr-map--picking,
+.rr-map.rr-map--picking .leaflet-interactive {
+    cursor: crosshair;
+}
+
+.rr-map .rr-report-marker-wrap {
+    background: transparent;
+    border: 0;
+}
+
+.rr-map .rr-report-marker-pin {
+    display: block;
+    width: 28px;
+    height: 28px;
+    margin: 2px 0 0 1px;
+    border: 3px solid var(--color-cream);
+    border-radius: 50% 50% 50% 0;
+    background: var(--color-clay);
+    box-shadow: 0 2px 6px rgb(23 35 31 / 0.45);
+    transform: rotate(-45deg);
+}
+
+html.rr-dialog-open,
+html.rr-dialog-open body {
+    overflow: hidden;
+}
+
+.rr-report-dialog {
+    width: calc(100% - 1rem);
+    max-width: 44rem;
+    max-height: calc(100dvh - 1rem);
+    margin: auto;
+    padding: 0;
+    border: 1px solid var(--color-line);
+    border-radius: 1rem;
+    background: var(--color-cream);
+    color: var(--color-ink);
+    box-shadow: 0 24px 60px rgb(11 42 37 / 0.35);
+}
+
+.rr-report-dialog::backdrop {
+    background: rgb(11 42 37 / 0.72);
+}
+
+.rr-report-dialog[open] {
+    display: block;
+}
+
+.rr-honeypot {
+    position: absolute;
+    left: -10000px;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+@media (min-width: 640px) {
+    .rr-report-dialog {
+        width: calc(100% - 2rem);
+        max-height: calc(100dvh - 2rem);
+    }
+}
